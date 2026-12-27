@@ -12,3 +12,6 @@ Plain HTML, CSS and JavaScript, no build step: open `index.html` or serve the fo
 Information only. Not a substitute for a qualified mechanic. In an emergency on the road call 911.
 
 Operated by MTS Mobile Truck Repair Service LLC · [truckrepairdirectory.com](https://truckrepairdirectory.com/)
+
+## Use it from an AI assistant (MCP)
+The same directory search is available to Claude, ChatGPT and other MCP clients at `https://truckrepairdirectory.com/mcp` (also `https://findtrucksservice.com/mcp`). Examples: [truck-repair-api-examples](https://github.com/truckdirectory/truck-repair-api-examples).
