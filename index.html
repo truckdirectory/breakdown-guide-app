@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Truck Breakdown Guide - Truck Repair Directory</title>
+<meta name="description" content="Find truck repair, towing, tire, trailer and reefer service near a place in the US and Canada, and look up truck fault codes. From Truck Repair Directory.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Truck Breakdown Guide</h1>
+<p class="lead">Broke down with a truck, trailer or reefer in the US or Canada? Find service near you, or look up the code on the dash. From <a href="https://truckrepairdirectory.com/">Truck Repair Directory</a>.</p>
+</header>
+<main>
+<section id="find" class="tool">
+<h2>Find truck service</h2>
+<form id="ff">
+<label class="wide">Where is the truck? <input id="place" placeholder="City, ST - ZIP - or I-40 exit 108 OK" required></label>
+<label>Service <select id="svc">
+<option value="mobile-truck-repair">Mobile truck repair</option>
+<option value="heavy-duty-towing">Heavy-duty towing</option>
+<option value="tire-repair-shop">Truck tires</option>
+<option value="semi-trailer-repair">Trailer repair</option>
+<option value="reefer-trailer-repair">Reefer repair</option>
+<option value="diesel-engine-repair">Diesel / engine repair</option>
+<option value="roadside-assistance">Roadside assistance</option>
+</select></label>
+<button type="submit">Search</button>
+</form>
+<div id="fout" aria-live="polite"></div>
+<p class="note">Live results from the <a href="https://truckrepairdirectory.com/">Truck Repair Directory</a> listings (more than 100,000). Call first: listed hours do not prove someone can come now, and the shop confirms price and arrival time.</p>
+</section>
+
+<section id="diag" class="tool">
+<h2>Diagnose</h2>
+<form id="df">
+<label>Code <input id="cd" placeholder="SPN 3251 FMI 0, ABS 12-1, TK 10, Carrier 00127, MID 128"></label>
+<label>Or what happened <input id="wd" placeholder="air leak, reefer not cooling, will not start"></label>
+<label>Vehicle <select id="vt"><option value="">(any)</option></select></label>
+<button type="submit">Look it up</button>
+</form>
+<div id="dout" aria-live="polite"></div>
+<p class="note">Code meanings are short plain-English summaries; confirm with the maker's service information. Road-call counts come from 929 anonymous calls in our
+<a href="https://huggingface.co/datasets/TruckRepairDirectory/commercial-truck-breakdown-guide">open dataset</a>; most have no recorded outcome, so each share shows the count behind it.</p>
+</section>
+
+<aside id="ai">
+<h2>Use it in Claude / ChatGPT</h2>
+<p>Add an MCP server URL as a custom connector (no sign-in):</p>
+<ul>
+<li><b>Truck Repair Directory app</b> - search real listed shops, towing, tire and mobile repair by place<br><code>https://truckrepairdirectory.com/mcp</code></li>
+<li><b>MTS Truck Repair</b> - shops, truck stops, breakdown plan and code lookups<br><code>https://findtrucksservice.com/mcp</code></li>
+</ul>
+</aside>
+</main>
+<footer>
+<p>Information only, not a substitute for a qualified mechanic. In an emergency (fire, smoke, injuries, a vehicle in a traffic lane) call 911.</p>
+<p><small>Operated by MTS Mobile Truck Repair Service LLC.</small></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
